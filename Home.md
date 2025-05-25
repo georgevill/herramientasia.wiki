@@ -7,4 +7,4 @@ Esta es la documentación del trabajo final de la asignatura de **Herramientas p
 5. [Como ejecutar el notebook](https://github.com/georgevill/herramientasia/wiki/5.-Como-ejecutar-el-notebook)
 6. [Descripción de las visualizaciones generadas](https://github.com/georgevill/herramientasia/wiki/6.-Descripci%C3%B3n-de-las-visualizaciones-generadas) 
 7. [Conclusiones](https://github.com/georgevill/herramientasia/wiki/6.-Conclusiones)
-8. [https://github.com/georgevill/herramientasia/wiki/7.-Bibliograf%C3%ADa](Bibliografía).
+8. [Bibliografía](https://github.com/georgevill/herramientasia/wiki/7.-Bibliograf%C3%ADa).
