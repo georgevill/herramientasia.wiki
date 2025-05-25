@@ -1,12 +1,9 @@
-1. Introducción
+Esta es la documentación del trabajo final de la asignatura de **Herramientas para la IA** de la **Maestría en Inteligencia Aplicada** de la Universidad Técnica Particular de Loja.
 
+1. Introducción
 2. Marco teórico de las tecnologías/librerías usadas
 3. Descripción del dataset usado
 4. Descripción de los pasos realizados en el proyecto
-4.1. Incluir una breve descripción de las visualizaciones generadas
+   4.1. Descripción de las visualizaciones generadas
 5. Conclusiones
 6. Bibliografía.
-
-
-
-1. hola
