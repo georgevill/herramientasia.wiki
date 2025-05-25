@@ -4,6 +4,6 @@ Esta es la documentación del trabajo final de la asignatura de **Herramientas p
 2. Marco teórico de las tecnologías/librerías usadas
 3. Descripción del dataset usado
 4. Descripción de los pasos realizados en el proyecto
-4.1. Descripción de las visualizaciones generadas
-5. Conclusiones
-6. Bibliografía.
+5. Descripción de las visualizaciones generadas
+6. Conclusiones
+7. Bibliografía.
